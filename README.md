@@ -1,8 +1,3 @@
-<div align="center">
-
-<img src="./vision-robot.svg" alt="Rotating 3D robot with computer vision detection box" width="600" />
-</div>
-
 Final-year software engineering student at **ESI Algiers**, working on **AI, Machine Learning and Computer Vision**.
 
 ## Focus
