@@ -2,10 +2,10 @@
 
 Final-year software engineering student at **ESI Algiers**, working on **AI, Machine Learning and Computer Vision**.
 
-##Focus
-- ** Deep learning · Object detection · 3D vision · Anomaly detection · Robot perception** 
+## Focus
+-  Deep learning · Object detection · 3D vision · Anomaly detection · Robot perception
 
-##Currently
+## Currently
 - **3D vision:** anatomical landmarks on 3D bone models (final-year project)
 - **Damage analysis:** dataset pipeline for vehicle damage detection with YOLO (GAM Impact Buildathon)
 
