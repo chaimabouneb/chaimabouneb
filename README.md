@@ -3,7 +3,7 @@
 Final-year software engineering student at **ESI Algiers**, working on **AI, Machine Learning and Computer Vision**.
 
 ##Focus
-Deep learning · Object detection · 3D vision · Anomaly detection · Robot perception
+- ** Deep learning · Object detection · 3D vision · Anomaly detection · Robot perception** 
 
 ##Currently
 - **3D vision:** anatomical landmarks on 3D bone models (final-year project)
