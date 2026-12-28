@@ -1,8 +1,5 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Chaima%20Bounab&fontSize=45&animation=fadeIn" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=AI+%26+Machine+Learning;Computer+Vision;Robotics+with+ROS2;Final-year+Software+Engineering+%40+ESI" alt="Typing animation" />
 <img src="./vision-robot.svg" alt="Rotating 3D robot with computer vision detection box" width="600" />
 </div>
 
